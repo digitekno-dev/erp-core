@@ -1,0 +1,9 @@
+/vendor
+/writable/cache
+/writable/logs
+/writable/session
+/writable/uploads
+.env
+node_modules
+.DS_Store
+note-development.txt

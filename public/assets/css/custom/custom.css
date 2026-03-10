@@ -1,0 +1,314 @@
+.right-form-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1040;
+    display: none;
+}
+
+.right-form {
+    position: fixed;
+    top: 0;
+    right: -400px;
+    width: 400px;
+    height: 100%;
+    background: #fff;
+    z-index: 1050;
+    transition: right 0.3s ease;
+    box-shadow: -2px 0 8px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+}
+
+.right-form.show {
+    right: 0;
+}
+
+.right-form-header {
+    padding: 1rem;
+    border-bottom: 1px solid #e9ecef;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.right-form-body {
+    padding: 1rem;
+    flex: 1;
+    overflow-y: auto;
+}
+
+.right-form-footer {
+    padding: 1rem;
+    border-top: 1px solid #e9ecef;
+    background: #f8f9fa;
+}
+
+div.dt-scroll-body thead {
+    display: none !important;
+}
+
+/* ================================
+   Reference Table Styling
+================================ */
+
+/* Header */
+.reference-table thead th {
+    background-color: #f1f3f5;
+    color: #343a40;
+    font-weight: 600;
+    border-bottom: 2px solid #dee2e6;
+    vertical-align: middle;
+}
+
+/* Body zebra */
+.reference-table tbody tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+.reference-table tbody tr:nth-child(even) {
+    background-color: #f9fafb;
+}
+
+/* Hover effect */
+.reference-table tbody tr:hover {
+    background-color: #e9f2ff;
+    cursor: pointer;
+}
+
+/* Selected row (optional for multi select) */
+.reference-table tbody tr.selected {
+    background-color: #d0e2ff !important;
+}
+
+/* Checkbox center (if multi select) */
+.reference-table td input[type="checkbox"] {
+    margin: 0 auto;
+    display: block;
+}
+
+/* Fix Select2 spacing bug in Cuba / Piaf */
+
+.select2-container {
+    width: 100% !important;
+}
+
+.select2-container--bootstrap .select2-selection {
+    min-height: 38px;
+    padding: 0.375rem 0.75rem;
+    line-height: 1.5;
+}
+
+/* REMOVE ghost spacing */
+.select2-container--bootstrap .select2-selection + .select2-selection {
+    margin-top: 0 !important;
+}
+
+/* Prevent dropdown pushing layout */
+.select2-container--bootstrap.select2-container--open {
+    margin-bottom: 0 !important;
+}
+
+/* Fix form-group extra space */
+.form-group:has(.select2-container) {
+    margin-bottom: 0.75rem;
+}
+
+.select2-results__option {
+    padding: 6px 12px;
+    font-size: 0.875rem;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__arrow{
+      top: 8px;
+      right: 8px;
+}
+
+/* CUBA STYLE DATATABLE PAGINATION */
+.pagination {
+    text-align: center;
+}
+
+.pagination .pagination {
+    display: inline-flex;
+    background: #f2f3f7;
+    border-radius: 50px;
+    padding: 6px 12px;
+    gap: 6px;
+}
+
+.pagination .page-item {
+    border-radius: 50%;
+}
+
+.pagination .page-link {
+    border-radius: 50%;
+    padding: 8px 16px;
+    color: #6c757d;
+    font-weight: 600;
+    border: none;
+    background: transparent;
+}
+
+.pagination .page-item.active .page-link {
+    background: #7366ff;
+    color: #fff;
+    box-shadow: 0 6px 12px rgba(115,102,255,.35);
+}
+
+.pagination .page-link:hover {
+    background: rgba(115,102,255,.15);
+}
+
+#global-loader{
+    position:fixed;
+    z-index:9999;
+    inset:0;
+}
+.global-loader-backdrop{
+    position:absolute;
+    inset:0;
+    background:rgba(255,255,255,.7);
+}
+.global-loader-box{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+}
+.global-loader-box .spinner-border{
+    width:3rem;
+    height:3rem;
+}
+.global-loader-box .mt-2{
+    font-size:1.25rem;
+    color:#343a40;
+}
+
+/* ERP row selection */
+table.dataTable tbody tr.erp-selected {
+    background: #eef2ff !important;
+    border-left: 4px solid #6366f1;
+}
+
+input[readonly]{
+      color: #ff0000;
+      cursor: not-allowed;
+}
+
+table.dataTable th, table.dataTable td.dt-center{
+      text-align: center !important;
+}
+
+.perm-table-wrap{
+    width:100%;
+    overflow-x:auto;
+}
+
+.perm-table-wrap table{
+    min-width: 1100px;   /* supaya kolom tidak mepet */
+    white-space: nowrap;
+}
+.wrap-col{
+    white-space: normal !important;
+    word-break: break-word;
+    max-width: 160px;
+}
+
+/* ===============================
+   ERP FORM SCALE FIX
+   =============================== */
+
+/* Label lebih kecil & rapih */
+[data-form-header] .form-label,
+[data-form-header] label {
+    font-size: 0.8rem;       /* default BS: ~0.875rem */
+    font-weight: 500;
+    margin-bottom: 0.25rem;
+    color: #555;
+}
+
+/* Input, select, textarea lebih ramping */
+[data-form-header] .form-control,
+[data-form-header] .form-select {
+    font-size: 0.85rem;
+    padding: 0.375rem 0.6rem;   /* default terlalu tinggi */
+    min-height: 34px;          /* default BS ~38px */
+}
+
+/* Password / text input konsisten */
+[data-form-header] input[type="text"],
+[data-form-header] input[type="password"] {
+    line-height: 1.4;
+}
+
+/* Section title (Master User) */
+[data-form-header] .card-header h5 {
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+/* User Roles table text */
+[data-form-header] table {
+    font-size: 0.8rem;
+}
+
+/* Checkbox & radio sedikit diperkecil */
+[data-form-header] input[type="checkbox"],
+[data-form-header] input[type="radio"] {
+    transform: scale(0.9);
+}
+
+.table-editor-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.4);
+  z-index: 1040;
+}
+
+.table-editor-panel {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  width: 420px;
+  background: #fff;
+  border-radius: 6px;
+  transform: translate(-50%, -50%);
+  z-index: 1050;
+  box-shadow: 0 10px 30px rgba(0,0,0,.25);
+}
+
+.editor-header,
+.editor-footer {
+  padding: 10px 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.editor-footer {
+  border-top: 1px solid #eee;
+  text-align: right;
+}
+
+[data-table-editor] tbody tr {
+    cursor: pointer;
+}
+
+[data-table-editor] tbody tr.table-active {
+    background-color: #e9ecef;
+}
+
+[data-table-editor] tbody tr.table-active td {
+    border-top: 2px solid #adb5bd;
+    border-bottom: 2px solid #adb5bd;
+}
+
+
+
+
+
+
+

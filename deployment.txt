@@ -1,0 +1,19 @@
+1. Localdevelopment
+docker-compose up -d
+
+2. Cloud Deployment
+# Initialize Terraform
+terraform init
+
+# Plan the infrastructure
+terraform plan
+
+# Apply the infrastructure
+terraform apply
+
+# Build and start containers
+docker-compose up -d
+
+# Create database schema (first time only)
+docker-compose exec app php spark migrate
+
